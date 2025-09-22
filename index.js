@@ -3,3 +3,4 @@ const b=20;
 const c=a+b;
 console.log(c)
 console.log("hello world")
+let d=40;
